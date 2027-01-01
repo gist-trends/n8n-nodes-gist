@@ -1,0 +1,18 @@
+{
+	"node": "@gist-trends/n8n-nodes-gist.gist",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Marketing & Content", "Analytics"],
+	"resources": {
+		"credentialDocumentation": [
+			{
+				"url": "https://github.com/gist-trends/n8n-nodes-gist?tab=readme-ov-file#credentials"
+			}
+		],
+		"primaryDocumentation": [
+			{
+				"url": "https://gist.the-alt.co/docs"
+			}
+		]
+	}
+}
